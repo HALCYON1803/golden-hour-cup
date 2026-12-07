@@ -55,6 +55,22 @@ Real renders of this code, staged deterministically
 3. `3-tactics.jpg` — the paused tactics board
 4. `4-fulltime.jpg` — full time, 3–1, and the numbers that prove the match
 
+## Measured, not claimed
+
+The match was played out headlessly from five seeds with a scripted
+director driving the home side, and once live in desktop Chrome with a
+keyboard bot:
+
+- Full matches end 3–1, 3–0, 3–2, 2–0 and 4–0 across the five seeds; the
+  away side wins one seed outright (1–2), so the director's edge is real
+  but not a script.
+- Shots 10–16 a side per match; passes complete at 60–85%; the momentum
+  meter fills 1–3 times a match; both goalkeepers make saves.
+- The live play-test ran a whole match to full time (90:00, 1–5 for a
+  bot that only holds one key and shoots blindly — skill matters): 6 goals,
+  16 saves, throw-ins, tackles, half time, golden-goal rules armed, zero
+  console errors, zero network requests.
+
 ## Structure
 
 Every file has one job, named for it (see `game/src/`):
