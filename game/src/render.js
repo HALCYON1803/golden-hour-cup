@@ -677,7 +677,8 @@ export function makeRenderer(canvas) {
     text(ctx, 'Lantern Bay Arena — the sun is setting, the lanterns are lit.', VIEW_W / 2, 336, `italic 18px ${SERIF}`, '#f4ead2', 'center', 'middle');
     text(ctx, 'HARBOUR LIGHTS  vs  EMBER ROVERS', VIEW_W / 2, 396, `bold 22px ${SANS}`, '#ffffff', 'center', 'middle');
     text(ctx, 'ONE RULE — THREE-PASS MOMENTUM: 3 good passes, then a POWER SHOT.', VIEW_W / 2, 440, `15px ${SANS}`, PALETTE.ink, 'center', 'middle');
-    text(ctx, 'WASD / ARROWS move  •  J pass  •  K shoot  •  SHIFT sprint  •  CLICK pass to a spot', VIEW_W / 2, 478, `14px ${SANS}`, PALETTE.inkDim, 'center', 'middle');
+    text(ctx, '5-A-SIDE  •  90 MINUTES  •  GOLDEN GOAL IF LEVEL', VIEW_W / 2, 466, `bold 13px ${SANS}`, PALETTE.boardGold, 'center', 'middle');
+    text(ctx, 'WASD / ARROWS move  •  J pass  •  K shoot  •  SHIFT sprint  •  CLICK pass to a spot', VIEW_W / 2, 496, `14px ${SANS}`, PALETTE.inkDim, 'center', 'middle');
     ctx.globalAlpha = blink;
     text(ctx, 'PRESS ENTER — KICK OFF', VIEW_W / 2, 540, `bold 20px ${SANS}`, '#ffffff', 'center', 'middle');
     ctx.globalAlpha = 1;
